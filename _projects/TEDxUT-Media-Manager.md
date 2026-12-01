@@ -1,6 +1,6 @@
 ---
 layout: page
-title: TEDxUT OCT2024
+title: TEDxUT - OCT2024
 description: Media Manager & Curating Team Member
 img: assets/img/tedxut-cover.jpg
 importance: 2
