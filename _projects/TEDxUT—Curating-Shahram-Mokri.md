@@ -1,6 +1,6 @@
 ---
 layout: page
-title: TEDxUT — Curating Shahram Mokri
+title: TEDxUT — OCT2024
 description: Developing a filmmaker's ideas into a TED-style talk
 img: assets/img/event-day-mokri.jpg
 importance: 3
