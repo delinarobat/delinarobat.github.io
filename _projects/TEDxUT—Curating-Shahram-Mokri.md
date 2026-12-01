@@ -1,6 +1,6 @@
 ---
 layout: page
-title: TEDxUT — OCT2024
+title: TEDxUT — may2025
 description: Developing a filmmaker's ideas into a TED-style talk
 img: assets/img/event-day-mokri.jpg
 importance: 3
@@ -10,7 +10,7 @@ related_publications: false
 
 ## Curating Shahram Mokri
 
-*TEDxUT · October 2024*
+*TEDxUT · may 2025*
 
 As a member of the **TEDxUT Curating Team**, I had the opportunity to work directly with filmmaker **Shahram Mokri** to develop his ideas into a TED-style talk.
 
