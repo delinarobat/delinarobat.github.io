@@ -3,7 +3,7 @@ layout: page
 title: TEDxKish 2026 Co-organizer & Curator
 description: Co-organizing and curating TEDxKish 2026, from speaker curation to promoting the event under wartime conditions
 img: assets/img/tedxkish-2026/everyone.jpg
-importance: 2
+importance: 1
 category: TEDx
 ---
 
