@@ -139,11 +139,7 @@ Organizing from Tehran for an event on Kish Island meant that we had to think ab
 
 Curating three very different talks, on art in crisis, on misinformation, and on how children grow, also taught me how to help a speaker turn an idea into a talk with a clear purpose.
 
-## Project Timeline
 
-**2026** — Planning, team coordination, and speaker curation  
-**2026** — Promotion through Kish's media, charity work, and local discounts  
-**5 November 2026** — TEDxKish 2026 took place at the Kish International Convention Center
 
 <!-- TODO: replace the 2026 entries with real months, as in your 2025 page. -->
 
