@@ -80,7 +80,7 @@ This theme felt especially close to the situation we were organizing in. The que
     </div>
 </div>
 
-[Watch the TEDx talk](#)
+[Watch the TEDx talk](https://youtu.be/3vtJLPIydtU?si=22u17kilLQ2-f0W_)
 
 ## Alireza Nikoo
 
@@ -98,7 +98,7 @@ The talk was built around a key distinction: a **valid scientific experiment is 
     </div>
 </div>
 
-[Watch the TEDx talk](#)
+[Watch the TEDx talk](https://youtu.be/uzZAl1CcYvk?si=lGqgNbw80f7e6OJ9)
 
 ## Ali Forootan
 
@@ -114,7 +114,7 @@ We curated a talk about **the most important things a child should learn while g
     </div>
 </div>
 
-[Watch the TEDx talk](#)
+[Watch the TEDx talk](https://youtu.be/ZYWZeNZPniw?si=RrLk22uY0GXu5onw)
 
 ## Behind the Scenes
 
