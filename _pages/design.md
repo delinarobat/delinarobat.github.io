@@ -30,13 +30,4 @@ Design is a way for me to communicate ideas, tell stories, and shape how people 
     {% endfor %}
   </div>
 
-  <h2 class="category">Urban Design Works</h2>
-
-  <div class="row row-cols-1 row-cols-md-3">
-    {% assign urban_design = site.design | where: "category", "Urban" | sort: "importance" %}
-    {% for project in urban_design %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-
 </div>
