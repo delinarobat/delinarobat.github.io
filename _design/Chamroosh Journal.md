@@ -2,7 +2,7 @@
 layout: page
 title: Chamroosh Journal
 description: Founding, visual identity, and graphic design for a student-led scientific and cultural journal
-img: "/assets/img/Design/Chamroosh journal/logo.png"
+img: "/assets/img/Design/Chamroosh journal/chamlogo.png"
 importance: 1
 category: Graphic
 ---
