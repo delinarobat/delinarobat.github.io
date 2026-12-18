@@ -24,7 +24,7 @@ I then worked on several posters for the house's events and activities. Since Se
 ## Posters & Event Graphics
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-7 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Sepand house/example1.png" title="Sepand House event poster designs" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -34,7 +34,7 @@ A few weeks into the collaboration, we also prepared for Photography Week. This 
 ## Photography Week
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-7 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Sepand house/photography's week.png" title="Photography Week visual content" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
