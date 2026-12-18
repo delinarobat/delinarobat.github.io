@@ -16,7 +16,7 @@ The name *Chamroosh* was inspired by a mythical bird in Iranian mythology, belie
 I also developed the journal's overall concept and defined four main sections to give its content a clear structure and identity.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Chamroosh journal/concept.png" title="Chamroosh journal concept and editorial structure" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
