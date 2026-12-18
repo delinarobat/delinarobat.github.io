@@ -211,6 +211,8 @@ collections:
     output: true
   teachings:
     output: true
+  design:
+    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
