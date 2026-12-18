@@ -37,7 +37,7 @@ After developing the concept and logo, I worked on establishing a consistent vis
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-5 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/Chamroosh journal/visual identity.png" title="Chamroosh visual identity and color palette" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/Design/Chamroosh journal/visual identity.png" title="Chamroosh visual identity and color palette" class="img-fluid rounded z-depth-1 chamroosh-last-image" %}
     </div>
 </div>
 
@@ -47,7 +47,7 @@ I designed a presentation to introduce the journal, communicate its concept and 
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-5 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/Chamroosh journal/presentation.png" title="Chamroosh introduction and team presentation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/Design/Chamroosh journal/presentation.png" title="Chamroosh introduction and team presentation" class="img-fluid rounded z-depth-1 chamroosh-last-image" %}
     </div>
 </div>
 
@@ -57,6 +57,14 @@ While the journal's internal page layouts were designed by Studio Velgard, I des
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-5 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/Chamroosh journal/social media.png" title="Chamroosh Instagram posts" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/Design/Chamroosh journal/social media.png" title="Chamroosh Instagram posts" class="img-fluid rounded z-depth-1 chamroosh-last-image" %}
     </div>
 </div>
+
+<style>
+.chamroosh-last-image {
+    height: 320px;
+    width: 100%;
+    object-fit: contain;
+}
+</style>
