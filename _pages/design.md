@@ -2,7 +2,7 @@
 layout: page
 title: Design
 permalink: /design/
-description: A selection of design work across professional, freelance, and personal projects.
+description: A selection of graphic, urban, architectural, and engineering design work.
 nav: true
 nav_order: 7
 horizontal: false
@@ -12,29 +12,29 @@ Design is a way for me to communicate ideas, tell stories, and shape how people 
 
 <div class="projects">
 
-  <h2 class="category">Part-time Design Work</h2>
+  <h2 class="category">Urban / Architecture / Engineering Design</h2>
 
   <div class="row row-cols-1 row-cols-md-3">
-    {% assign part_time_design = site.design | where: "category", "Part-time" | sort: "importance" %}
-    {% for project in part_time_design %}
+    {% assign built_environment_design = site.design | where: "category", "Urban-Architecture-Engineering" | sort: "importance" %}
+    {% for project in built_environment_design %}
       {% include projects.liquid %}
     {% endfor %}
   </div>
 
-  <h2 class="category">Freelance Projects</h2>
+  <h2 class="category">Graphic Design Works</h2>
 
   <div class="row row-cols-1 row-cols-md-3">
-    {% assign freelance_design = site.design | where: "category", "Freelance" | sort: "importance" %}
-    {% for project in freelance_design %}
+    {% assign graphic_design = site.design | where: "category", "Graphic" | sort: "importance" %}
+    {% for project in graphic_design %}
       {% include projects.liquid %}
     {% endfor %}
   </div>
 
-  <h2 class="category">Personal Projects</h2>
+  <h2 class="category">Urban Design Works</h2>
 
   <div class="row row-cols-1 row-cols-md-3">
-    {% assign personal_design = site.design | where: "category", "Personal" | sort: "importance" %}
-    {% for project in personal_design %}
+    {% assign urban_design = site.design | where: "category", "Urban" | sort: "importance" %}
+    {% for project in urban_design %}
       {% include projects.liquid %}
     {% endfor %}
   </div>
