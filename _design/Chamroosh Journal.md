@@ -36,7 +36,7 @@ For the logo, I took inspiration from traditional illustrations of Chamroosh. I 
 After developing the concept and logo, I worked on establishing a consistent visual identity for the journal. The color palette drew inspiration from Iranian colors, while maintaining a formal and academic character that suited the journal's purpose.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-5 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Chamroosh journal/visual identity.png" title="Chamroosh visual identity and color palette" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -46,7 +46,7 @@ After developing the concept and logo, I worked on establishing a consistent vis
 I designed a presentation to introduce the journal, communicate its concept and structure, and gain the faculty's approval. It also helped me present the idea to potential team members and expand the editorial team.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-5 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Chamroosh journal/presentation.png" title="Chamroosh introduction and team presentation" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -56,7 +56,7 @@ I designed a presentation to introduce the journal, communicate its concept and 
 While the journal's internal page layouts were designed by Studio Velgard, I designed its Instagram posts myself. Each post was developed around the subject of its corresponding issue or article, helping translate the journal's academic and cultural topics into engaging visual content.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-5 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Chamroosh journal/social media.png" title="Chamroosh Instagram posts" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
