@@ -43,10 +43,10 @@ I also designed presentations for two fashion-related projects, focusing on pres
 These are initial design explorations for the social media presence of a psychologist. The concepts were developed as preliminary ideas and were not ultimately used.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-5 mt-3 mt-md-0">
+    <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/mini Projects/insta psych.png" title="Initial Instagram design concepts for a psychologist" class="img-fluid rounded z-depth-1" %}
     </div>
-    <div class="col-sm-5 mt-3 mt-md-0">
+    <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/mini Projects/social media psych.png" title="Initial social media design concepts for a psychologist" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
