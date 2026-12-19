@@ -18,7 +18,7 @@ I designed logos for three different projects: SEEN, No-Amouz, and Yara Honar.
         {% include figure.liquid path="assets/img/Design/mini Projects/SEEN Logo.png" title="SEEN logo design" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/mini%20Projects/NOAMOUZ.png" title="No-Amouz logo design" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/Design/mini Projects/NOAMOUZ.png" title="No-Amouz logo design" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/mini Projects/yara honar logo.png" title="Yara Honar logo design" class="img-fluid rounded z-depth-1" %}
