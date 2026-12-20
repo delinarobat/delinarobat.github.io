@@ -11,7 +11,29 @@ Together with my teammates, Mehdi and Amir, we completed this project as part of
 
 The project focused on the design of urban water supply and wastewater collection networks for Masjed Soleiman City. We studied the region's geographical and demographic characteristics, estimated future population and water demand, and designed the water distribution and wastewater collection networks. We also analyzed their hydraulic performance using WaterGEMS and SewerGEMS, respectively.
 
-As part of the design process, we determined the pipe routes and layout in AutoCAD. We then developed and assessed different fire-demand scenarios to evaluate the network's performance under fire conditions. Based on the city's critical locations and areas requiring greater protection, we also assessed and designed suitable locations for fire hydrants.
+As part of the design process, we determined the routes and layout of the water and wastewater pipelines in AutoCAD.
+
+<div class="row justify-content-sm-center">
+    <div class="col-sm-10 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/lole.png" title="Pipe route planning and network layout in AutoCAD" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+We then developed and assessed different fire-demand scenarios to evaluate how the water distribution network would perform under various fire conditions.
+
+<div class="row justify-content-sm-center">
+    <div class="col-sm-10 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/senarios.png" title="Fire-demand scenarios and network analysis" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+Based on the city's critical locations and areas requiring greater protection, we assessed and designed suitable locations for fire hydrants to improve emergency water access across the network.
+
+<div class="row justify-content-sm-center">
+    <div class="col-sm-10 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/shir.png" title="Fire hydrant placement based on critical city locations" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 We received a final grade of **19.15/20** for the project.
 
@@ -22,18 +44,4 @@ We received a final grade of **19.15/20** for the project.
   <span class="badge badge-pill badge-light">SewerGEMS</span>
   <span class="badge badge-pill badge-light">AutoCAD</span>
   <span class="badge badge-pill badge-light">Microsoft Excel</span>
-</div>
-
-## Project Images
-
-<div class="row justify-content-sm-center">
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/lole.png" title="Pipe route planning and network layout in AutoCAD" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/senarios.png" title="Fire-demand scenarios and network analysis" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/shir.png" title="Fire hydrant placement based on critical city locations" class="img-fluid rounded z-depth-1" %}
-    </div>
 </div>
