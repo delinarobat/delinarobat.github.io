@@ -15,7 +15,15 @@ Although 3D modeling in Revit was an optional part of the assignment, we decided
 
 We received a final grade of **18/20** for the project.
 
-**Software:** ETABS 2022, CSI SAFE 2022, AutoCAD, Revit, and Microsoft Excel.
+**Software & Tools**
+
+<div class="d-flex flex-wrap" style="gap: 8px;">
+  <span class="badge badge-pill badge-light">ETABS 2022</span>
+  <span class="badge badge-pill badge-light">CSI SAFE 2022</span>
+  <span class="badge badge-pill badge-light">AutoCAD</span>
+  <span class="badge badge-pill badge-light">Revit</span>
+  <span class="badge badge-pill badge-light">Microsoft Excel</span>
+</div>
 
 ## Project Images
 
