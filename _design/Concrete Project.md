@@ -14,7 +14,7 @@ The building was designed using a dual structural system, combining intermediate
 We then calculated the building loads, including dead, live, snow, and seismic loads, based on the relevant Iranian building codes. The structural model was developed in ETABS, where we defined the materials, sections, load patterns, diaphragms, and structural elements.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Concrete Project/Picture1.png" title="ETABS structural model" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -22,7 +22,7 @@ We then calculated the building loads, including dead, live, snow, and seismic l
 We applied the calculated loads and performed both equivalent static and response spectrum analyses. After running the analyses, we evaluated the structural performance through several checks, including torsional irregularity, story drift, stability, and overturning. We also reviewed the placement and dimensions of the shear walls to achieve an appropriate lateral load-resisting system.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Concrete Project/Picture3.png" title="Structural analysis results in ETABS" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -30,7 +30,7 @@ We applied the calculated loads and performed both equivalent static and respons
 The design process included the reinforcement design of beams and columns in ETABS. We checked the relevant code requirements and reviewed the resulting reinforcement details.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Concrete Project/Picture5.png" title="Reinforced concrete member design" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -38,7 +38,7 @@ The design process included the reinforcement design of beams and columns in ETA
 We also designed the shear walls and checked the related code requirements to ensure that the lateral-force-resisting system met the project criteria.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Concrete Project/Picture4.png" title="Shear wall design in ETABS" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
