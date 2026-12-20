@@ -14,7 +14,7 @@ The project focused on the design of urban water supply and wastewater collectio
 As part of the design process, we determined the routes and layout of the water and wastewater pipelines in AutoCAD.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/lole.png" title="Pipe route planning and network layout in AutoCAD" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -22,7 +22,7 @@ As part of the design process, we determined the routes and layout of the water 
 We then developed and assessed different fire-demand scenarios to evaluate how the water distribution network would perform under various fire conditions.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/senarios.png" title="Fire-demand scenarios and network analysis" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
@@ -30,7 +30,7 @@ We then developed and assessed different fire-demand scenarios to evaluate how t
 Based on the city's critical locations and areas requiring greater protection, we assessed and designed suitable locations for fire hydrants to improve emergency water access across the network.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-10 mt-3 mt-md-0">
+    <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Design/Water and Wastewater Project/shir.png" title="Fire hydrant placement based on critical city locations" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
