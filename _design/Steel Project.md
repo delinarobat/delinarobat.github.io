@@ -2,7 +2,7 @@
 layout: page
 title: Steel Structure Design
 description: Structural analysis and design of an eight-story residential steel building in Tehran
-img: "/assets/img/Design/Steel Project/revit.png"
+img: "/assets/img/Design/Steel Project/sec.png"
 importance: 1
 category: Urban-Architecture-Engineering
 ---
