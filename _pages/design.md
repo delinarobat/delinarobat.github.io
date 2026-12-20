@@ -32,6 +32,19 @@ Over time, I've learned and experimented with a variety of tools, applying them 
         </div>
       </a>
     </div>
+    <div class="col">
+      <a href="/design/Water%20and%20Wastewater%20Project/" style="display: block; color: inherit; text-decoration: none;">
+        <div class="card h-100 hoverable" style="display: block !important; visibility: visible !important; opacity: 1 !important;">
+          <figure style="display: block; margin: 0;">
+            <img src="/assets/img/Design/Water%20and%20Wastewater%20Project/lole.png" class="card-img-top" alt="Urban water supply and wastewater network map" style="display: block; width: 100%; height: auto;">
+          </figure>
+          <div class="card-body" style="display: block;">
+            <h2 class="card-title">Urban Water Supply &amp; Wastewater Network Design</h2>
+            <p class="card-text">Design and hydraulic analysis of water supply and wastewater collection networks for Masjed Soleiman City</p>
+          </div>
+        </div>
+      </a>
+    </div>
   </div>
 
   <h2 class="category">Graphic Design Works</h2>
