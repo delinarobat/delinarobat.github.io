@@ -23,7 +23,7 @@ Over time, I've learned and experimented with a variety of tools, applying them 
       <a href="/design/Steel%20Project/" style="display: block; color: inherit; text-decoration: none;">
         <div class="card h-100 hoverable" style="display: block !important; visibility: visible !important; opacity: 1 !important;">
           <figure style="display: block; margin: 0;">
-            <img src="/assets/img/Design/Steel%20Project/revit.png" class="card-img-top" alt="3D Revit model of the steel residential building" style="display: block; width: 100%; height: auto;">
+            <img src="/assets/img/Design/Steel%20Project/sec.png" class="card-img-top" alt="3D structural model of the steel residential building" style="display: block; width: 100%; height: auto;">
           </figure>
           <div class="card-body" style="display: block;">
             <h2 class="card-title">Steel Structure Design</h2>
